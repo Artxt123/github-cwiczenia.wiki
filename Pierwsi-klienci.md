@@ -1,0 +1,1 @@
+Tutaj charakteryzujemy naszych pierwszych klientów popularyzujących aplikację
